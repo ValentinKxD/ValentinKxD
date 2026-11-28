@@ -1,6 +1,6 @@
 ## 👋 About Me
 
-- 🎓 Computer Science student
+- 🎓 Information Systems and Technologies student
 - 💻 Focused on **Frontend Development** with React & TypeScript
 - 🤖 Building Telegram bots with Python & aiogram
 - 🔌 Experienced in working with third-party REST APIs
