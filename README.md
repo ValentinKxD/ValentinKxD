@@ -1,3 +1,16 @@
+## ⚡Tech Stack
+
+```ts
+const me = {
+  languages: ["Python", "JavaScript", "TypeScript"],
+  frontend: ["HTML", "CSS", "SCSS", "React", "MUI", "Tailwind CSS"],
+  backend: ["Node.js", "aiogram"],
+  databases: ["SQLite"],
+  tools: ["Git", "Vite"],
+};
+```
+
+
 ## 📊 GitHub Stats
 
 <div align="center">
